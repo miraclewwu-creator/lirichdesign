@@ -1,0 +1,47 @@
+/* Lirich Studio: public navigation is a separate opaque band above the page. */
+:root { --site-nav-band:54px; }
+body > header.site-header,
+body.bespoke-page > header.site-header.bespoke-header,
+body.project-detail-page[data-vision-mode="reference"] > header.site-header.detail-site-header,
+body > header.site-header.is-scrolled,
+body > header.site-header.menu-active {
+  position:relative;
+  inset:auto;
+  height:var(--site-nav-band);
+  background:#fff !important;
+  color:#121212 !important;
+}
+body.services-page > header.site-header + .services-main {padding-top:0}
+body > header.site-header + main > .hero {margin-top:0}
+body.projects-page .projects-intro {padding-top:calc(174px - var(--site-nav-band))}
+body.contact-page .contact-intro {
+  padding-top:calc(var(--header-height,85px) - var(--site-nav-band));
+  min-height:calc(452px - var(--site-nav-band));
+}
+body.about-page .about-copy-section {padding-top:calc(var(--header-height,85px) + 40px - var(--site-nav-band))}
+
+/* The detail pages keep their established white-panel transition. The opening
+   and returning header share one permanent space; the photo starts below it. */
+body.project-detail-page[data-vision-mode="reference"] > header.detail-site-header + main {padding-top:var(--site-nav-band)}
+body.project-detail-page[data-vision-mode="reference"] > header.detail-site-header:not([data-vision-nav]),
+body.project-detail-page[data-vision-mode="reference"] > header.detail-site-header[data-vision-nav="intro"],
+body.project-detail-page[data-vision-mode="reference"] > header.detail-site-header[data-vision-nav="away"] {
+  position:absolute;inset:0 0 auto;transform:none;transition:none;
+}
+body.project-detail-page[data-vision-mode="reference"] > header.detail-site-header[data-vision-nav="panel"],
+body.project-detail-page[data-vision-mode="reference"] > header.detail-site-header[data-vision-nav="exit"] {position:fixed;inset:0 0 auto}
+
+@media (width <= 820px) {
+  :root { --site-nav-band:56px; }
+  body > header.site-header .menu-toggle { min-height:44px;min-width:44px; }
+  body > header.site-header .mobile-menu {
+    top:var(--site-nav-band);
+    padding-block-start:clamp(40px,10vh,96px);
+    overflow-y:auto;
+    visibility:hidden;
+  }
+  body > header.site-header.menu-active .mobile-menu {visibility:visible}
+  body.projects-page .projects-intro {padding-top:calc(142px - var(--site-nav-band))}
+  body.contact-page .contact-intro {min-height:calc(320px - var(--site-nav-band))}
+  body.about-page .about-copy-section {padding-top:calc(var(--header-height,85px) + 52px - var(--site-nav-band))}
+}
