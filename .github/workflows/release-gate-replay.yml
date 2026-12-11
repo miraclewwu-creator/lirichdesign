@@ -1,0 +1,16 @@
+name: Website release gate historical replay
+on:
+  push:
+    branches: [review/website-release-gate]
+permissions:
+  contents: read
+jobs:
+  historical-replay:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - run: python3 release-check/replay.py --repo .
