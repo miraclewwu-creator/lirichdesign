@@ -1,0 +1,5 @@
+# Lirich Studio website: English typography release gate
+
+All published pages and private drafts must use the owner-supplied Futuri Regular (400) and Futuri Bold (700) for English, including headings, body copy, controls, captions and footer. Use weight to establish hierarchy. No italic, oblique, synthetic bold or synthetic slant. Preserve text semantics and do not change approved layout, colors or imagery to compensate for font drift. Do not turn draft pages into public routes.
+
+For hosted pages use `/assets/lirich-english-type-v1.css` after page styles. For local or standalone previews, embed or package the same two faces if the site assets are unavailable. A CMS build or manually edited page must retain its typography stylesheet. Before publishing, confirm both real faces load in the browser, inspect typography on desktop and mobile, and check menus, cards, contact controls and footer. Fail the release for unapproved families/italics, missing fonts, newly clipped text or a draft published by accident.

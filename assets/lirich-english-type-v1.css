@@ -1,0 +1,11 @@
+/* Lirich Studio: English typography standard. Supplied Futuri Regular and Bold only. */
+@font-face{font-family:"Lirich Futuri";src:url("/assets/futuri-regular-DvQIkc4S.ttf") format("truetype");font-style:normal;font-weight:400;font-display:swap}
+@font-face{font-family:"Lirich Futuri";src:url("/assets/lirich-futuri-bold.ttf") format("truetype");font-style:normal;font-weight:700;font-display:swap}
+:root{--lirich-english-font:"Lirich Futuri",sans-serif}
+html[lang|="en"],html[lang|="en"] :where(*):lang(en),
+html[lang|="en"] :where(*):lang(en)::before,html[lang|="en"] :where(*):lang(en)::after,
+html[lang|="en"] :where(input,textarea):lang(en)::placeholder{
+  font-family:var(--lirich-english-font)!important;
+  font-style:normal!important;
+  font-synthesis:none!important;
+}
