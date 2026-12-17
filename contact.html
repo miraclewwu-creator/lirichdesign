@@ -7,7 +7,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="description" content="Contact LIRICH STUDIO about an interior design project or a furniture enquiry. The current form prepares an email for you to send." />
     <title>Design &amp; Furniture Enquiries | LIRICH STUDIO</title>
-    <script type="module" crossorigin src="/contact.js?v=3"></script>
+    <script type="module">import "/assets/site-effects-BGUe-mGV.js";import "/assets/script-Bqn--cBF.js";</script>
     <link rel="modulepreload" crossorigin href="/assets/site-effects-BGUe-mGV.js">
     <link rel="modulepreload" crossorigin href="/assets/script-Bqn--cBF.js">
     <link rel="stylesheet" crossorigin href="/assets/site-effects-CSmrkc88.css">
@@ -17,6 +17,33 @@
   <link rel="stylesheet" href="/assets/lirich-footer-v3-20261215.css">
 <link rel="stylesheet" href="/assets/lirich-english-type-v1.css">
 <link rel="stylesheet" href="/assets/lirich-footer-logo-20261215.css">
+<style id="lirich-contact-form-20261217">.contact-form-section{padding:clamp(55px,8vw,110px) 22px;scroll-margin-top:60px}
+.contact-form-shell{--contact-brand:#341a16;display:grid;grid-template-columns:minmax(0,1.85fr) minmax(0,1fr);gap:18px;align-items:start;max-width:1130px;margin:auto;color:var(--contact-brand)}
+.contact-form-shell .contact-form,.contact-quote-card{width:100%;box-sizing:border-box;padding:clamp(18px,3vw,36px);background:#fff;border:1px solid #ddd5cf;border-radius:24px}
+.contact-form-shell h2{margin:0 0 12px;font-size:clamp(26px,3.3vw,42px);line-height:1.06;font-weight:700;letter-spacing:-.025em}
+#contact-email-notice,.contact-quote-card p{line-height:1.5;font-size:16px;margin:0 0 14px}
+.contact-form-shell .contact-fields,.contact-company-row{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.contact-field--wide{grid-column:1/-1}
+.contact-form-shell .contact-field{min-width:0;display:flex;flex-direction:column;gap:6px;font-size:15px;font-weight:700;line-height:1.25}
+.contact-company-row{align-items:end}
+.contact-field small{font-size:12px;font-weight:400;color:#6a5c56}
+.contact-form-shell :is(.contact-field input,.contact-field textarea,.contact-field select){box-sizing:border-box;border:1px solid #d0c7c1;border-radius:11px;color:#341a16;background:#fff;outline:0;min-width:0;width:100%;height:46px;padding:9px 12px;font-size:16px;line-height:1.25}
+.contact-form-shell .contact-field textarea{height:auto;min-height:107px}
+.contact-form-shell :is(input,textarea)::placeholder{color:#70645f}
+.contact-form-shell :is(input,textarea,select,button,a):focus-visible{outline:2px solid #795146;outline-offset:2px}
+.contact-form-shell .contact-form-footer{align-items:center;gap:12px;flex-wrap:wrap}
+.contact-form-shell .contact-required{font-size:14px;color:#6a5c56;line-height:1.3}
+.contact-form-shell .contact-send,.contact-pill-outline{box-sizing:border-box;display:inline-flex;align-items:center;justify-content:center;border-radius:999px;border:1px solid #341a16;min-height:44px;height:auto;padding:10px 18px;font-size:15px;font-weight:700;line-height:1.25;letter-spacing:0;text-transform:none;text-decoration:none}
+.contact-form-shell .contact-send{color:#fff;background:#341a16}.contact-form-shell .contact-send:hover{color:#fff;background:#502e28;border-color:#502e28}
+.contact-pill-outline{color:#341a16;background:transparent}.contact-pill-outline:hover{color:#fff;background:#341a16}
+.contact-quote-card h2{font-size:clamp(24px,2.5vw,34px)}
+.contact-quote-card .contact-quote-eyebrow{font-size:12px;letter-spacing:.13em;font-weight:700}
+.contact-quote-card .contact-direct-email{margin:20px 0 0;font-size:14px;overflow-wrap:anywhere}
+.contact-form-status[hidden],.contact-draft-link[hidden]{display:none}
+@media(max-width:720px){.contact-form-shell{grid-template-columns:minmax(0,1fr)}.contact-quote-card{grid-row:1}}
+@media(max-width:450px){.contact-form-section{padding-left:14px;padding-right:14px}.contact-form-shell .contact-fields{grid-template-columns:minmax(0,1fr)}.contact-company-row{gap:9px}.contact-form-shell .contact-company-row input{padding-inline:8px}.contact-form-shell .contact-company-row label>span{min-height:2.5em}}
+
+.contact-form-shell .contact-service[hidden]{display:none}</style>
 </head>
   <body class="contact-page" id="top">
     <header class="site-header site-header--solid is-scrolled" aria-label="Primary navigation">
@@ -69,55 +96,46 @@
         />
       </section>
 
-      <section class="contact-form-section" aria-label="Inquiry form">
-        <form class="contact-form" id="contact-form" aria-describedby="contact-email-notice">
-          <p id="contact-email-notice">Complete all fields, then select Prepare Email to open your email app with your inquiry already filled in. You can also email <a href="mailto:info@lirichdesign.com">info@lirichdesign.com</a> directly.</p>
-          <fieldset class="inquiry-types">
-            <legend class="sr-only">Inquiry type</legend>
-            <label><input type="radio" name="inquiryType" value="General Inquiry" checked /> General Inquiry</label>
-            <label><input type="radio" name="inquiryType" value="Contract Inquiry" /> Contract Inquiry</label>
-            <label><input type="radio" name="inquiryType" value="Distributor Inquiry" /> Distributor Inquiry</label>
-          </fieldset>
-
-          <div class="contact-fields">
-            <label class="contact-field">
-              <span class="sr-only">Full Name</span>
-              <input type="text" name="fullName" placeholder="Full Name*" autocomplete="name" required />
-            </label>
-            <label class="contact-field">
-              <span class="sr-only">Email</span>
-              <input type="email" name="email" placeholder="Email*" autocomplete="email" required />
-            </label>
-            <label class="contact-field">
-              <span class="sr-only">Company</span>
-              <input type="text" name="companyName" placeholder="Company*" autocomplete="organization" required />
-            </label>
-            <label class="contact-field">
-              <span class="sr-only">Country</span>
-              <input type="text" name="country" placeholder="Country*" autocomplete="country-name" required />
-            </label>
-            <label class="contact-field contact-field--wide">
-              <span class="sr-only">How did you hear about us?</span>
-              <input type="text" name="referralSource" placeholder="How did you hear about us?*" required />
-            </label>
-            <label class="contact-field contact-field--wide">
-              <span class="sr-only">Subject</span>
-              <input type="text" name="subjectField" placeholder="Subject*" required />
-            </label>
-            <label class="contact-field contact-field--wide">
-              <span class="sr-only">Message</span>
-              <textarea name="message" placeholder="Message*" required></textarea>
-            </label>
-          </div>
-
-          <div class="contact-form-footer">
-            <p class="contact-required">*Required fields</p>
-            <button class="contact-send" type="submit">Prepare Email</button>
-          </div>
-          <a class="contact-draft-link" hidden>Open Email Draft</a>
-          <p class="contact-form-status" role="status" aria-live="polite"></p>
-        </form>
+      <section class="contact-form-section" aria-label="Contact form" id="contact-form-area">
+        <div class="contact-form-shell">
+          <form class="contact-form" id="contact-form" method="post" aria-labelledby="contact-form-title" aria-describedby="contact-email-notice">
+            <h2 id="contact-form-title">Contact the Studio</h2>
+            <p id="contact-email-notice">For general enquiries and project quotes. Prepare Email creates a draft for you to review and send.</p>
+            
+            <div class="contact-fields">
+              <label class="contact-field contact-field--wide">
+                <span>Enquiry type</span>
+                <select name="inquiryType"><option>General enquiry</option><option>Distributor enquiry</option><option>Project quotation</option></select>
+              </label>
+              <label class="contact-field contact-field--wide contact-service" hidden><span>Service *</span><select name="service" disabled><option value="">Select a service</option><option>Design services</option><option>Bespoke furniture</option><option>Design and bespoke furniture</option><option>A piece from Collections</option><option>Not sure yet</option></select></label>
+              <label class="contact-field contact-field--wide">
+                <span>Full name *</span><input name="fullName" autocomplete="name" required maxlength="120" placeholder="Your name">
+              </label>
+              <div class="contact-company-row contact-field--wide">
+                <label class="contact-field"><span>Company name <small>(optional)</small></span><input name="companyName" autocomplete="organization" maxlength="120" placeholder="Company name"></label>
+                <label class="contact-field"><span>Company website <small>(optional)</small></span><input type="url" name="companyWebsite" autocomplete="url" maxlength="250" pattern="https?://.+" placeholder="https://example.com"></label>
+              </div>
+              <label class="contact-field"><span>Email *</span><input type="email" name="email" autocomplete="email" required maxlength="180" placeholder="you@example.com"></label>
+              <label class="contact-field"><span>Country / region <small>(optional)</small></span><input name="country" autocomplete="country-name" maxlength="120" placeholder="Your country or region"></label>
+              <label class="contact-field contact-field--wide"><span>Message *</span><textarea name="message" required maxlength="2000" rows="4" placeholder="How can we help?"></textarea></label>
+            </div>
+            <div class="contact-form-footer">
+              <p class="contact-required">* Required fields</p>
+              <button class="contact-send" type="submit" disabled>Prepare Email</button>
+            </div>
+            <p class="contact-form-status" role="status" aria-live="polite" hidden></p>
+            <a class="contact-draft-link contact-pill-outline" hidden>Open Email Draft</a>
+          </form>
+          <aside class="contact-quote-card" aria-labelledby="contact-quote-title">
+            <p class="contact-quote-eyebrow">DESIGN &amp; FURNITURE</p>
+            <h2 id="contact-quote-title">Looking for a quote?</h2>
+            <p>Tell us about your space, a piece from Collections, or furniture you’d like us to make.</p>
+            <a class="contact-pill-outline" href="#contact-form-area" data-contact-quote>Request a Quote</a>
+            <p class="contact-direct-email">Prefer email? <a href="mailto:info@lirichdesign.com">info@lirichdesign.com</a></p>
+          </aside>
+        </div>
       </section>
+
     </main>
 
     <footer id="contact" class="lirich-footer" aria-label="Lirich Studio footer"><div class="lirich-frame">
@@ -126,7 +144,7 @@
 <section><h2>Contact</h2><ul><li><a href="mailto:info@lirichdesign.com">info@lirichdesign.com</a></li><li><a href="/contact.html">Contact us</a></li></ul></section>
 <section><h2>Collections</h2><ul><li>Original furniture</li><li>Reimagined antiques</li></ul></section>
 <section><h2>Explore</h2><ul><li><a href="/about.html">About Us</a></li><li><a href="/services.html#project-management">How We Work</a></li><li><a href="/projects.html">Projects</a></li><li><a href="/bespoke.html">Bespoke</a></li><li><a href="/services.html#procurement">Trade &amp; Contract</a></li></ul></section>
-<section><h2>Project inquiries</h2><p>Tell us what you’re working on,<br>from a space to a single piece.</p><a class="lirich-cta" href="/contact.html">Discuss a project <span aria-hidden="true"><svg width="12" height="12" viewBox="0 0 12 12" fill="none" style="display:block" focusable="false"><path d="M2.6 9.4 9.4 2.6M4.7 2.6h4.7v4.7" stroke="currentColor" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a></section>
+<section><h2>Project inquiries</h2><p>Tell us what you’re working on,<br>from a space to a single piece.</p><a class="lirich-cta" href="#contact-form-area" data-contact-quote>Request a Quote <span aria-hidden="true"><svg width="12" height="12" viewBox="0 0 12 12" fill="none" style="display:block" focusable="false"><path d="M2.6 9.4 9.4 2.6M4.7 2.6h4.7v4.7" stroke="currentColor" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a></section>
 </div>
 <div class="lirich-footline"><p>© 2026 Lirich Studio. All rights reserved.</p><nav class="lirich-social" aria-label="Social media"><a href="https://www.instagram.com/lirichstudio/" target="_blank" rel="noopener noreferrer">Instagram</a><a href="https://www.facebook.com/profile.php?id=61596786473923" target="_blank" rel="noopener noreferrer">Facebook</a><span class="lirich-social-pending" title="Channel link pending">YouTube</span></nav></div>
 </div></footer>
@@ -134,5 +152,29 @@
     <div data-site-effects aria-hidden="true"></div>
     <noscript><p>Please email <a href="mailto:info@lirichdesign.com">info@lirichdesign.com</a> directly. The draft tool requires JavaScript.</p></noscript>
   <script defer src="/assets/lirich-analytics-consent.js"></script>
+<script>(()=> {
+const form=document.querySelector('#contact-form'),status=form.querySelector('.contact-form-status'),link=form.querySelector('.contact-draft-link'),submit=form.querySelector('button[type=submit]');
+const type=form.elements.inquiryType,service=form.elements.service,serviceRow=service.closest('label');
+const update=()=>{const quote=type.value==='Project quotation';serviceRow.hidden=!quote;service.disabled=!quote;service.required=quote;};
+type.addEventListener('change',update);
+document.querySelectorAll('[data-contact-quote]').forEach(a=>a.addEventListener('click',()=>{type.value='Project quotation';update();clear();service.focus({preventScroll:true});}));
+update();
+const clear=()=>{link.hidden=true;link.removeAttribute('href');status.hidden=true;status.textContent='';};
+form.addEventListener('input',e=>{if(e.target.required)e.target.setCustomValidity(e.target.value.trim()?'':'Please complete this field.');clear();});
+form.addEventListener('change',clear);
+form.addEventListener('submit',e=>{
+  e.preventDefault();
+  for(const input of form.querySelectorAll('[required]'))input.setCustomValidity(input.value.trim()?'':'Please complete this field.');
+  if(!form.reportValidity())return;
+  const fields=new FormData(form),v=k=>String(fields.get(k)||'').trim();
+  const subject='Lirich Studio | '+v('inquiryType');
+  const lines=[['Enquiry type','inquiryType'],['Service','service'],['Full name','fullName'],['Company name','companyName'],['Company website','companyWebsite'],['Email','email'],['Country / region','country']].flatMap(([label,key])=>v(key)?[label+': '+v(key)]:[]);
+  const body=lines.join('\r\n')+'\r\n\r\n'+v('message');
+  link.href='mailto:info@lirichdesign.com?subject='+encodeURIComponent(subject)+'&body='+encodeURIComponent(body);
+  link.hidden=false;status.hidden=false;status.textContent='Draft prepared. Open it in your email app, review it, then send it yourself.';
+});
+submit.disabled=false;
+
+})();</script>
 </body>
 </html>
